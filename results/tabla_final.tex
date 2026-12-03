@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Resultados tras 500 iteraciones (protocolo completo).}
+\label{tab:resfinal}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccrr}
+\toprule
+Instancia & $Z^{*}$ & Algoritmo & Costo medio $\pm$ DE & Mejor & Brecha media (\%) $\pm$ DE & CPU (s) $\pm$ DE & $t_{95}$ \\
+\midrule
+\multirow{3}{*}{A-n32-k5} & \multirow{3}{*}{784} & AG estándar & 866.8 $\pm$ 43.7 & 789 & \textbf{10.57 $\pm$ 5.57} & 1.55 $\pm$ 0.21 & 97 \\
+ &  & PSO discreto & 1016.0 $\pm$ 57.2 & 925 & 29.60 $\pm$ 7.30 & 1.45 $\pm$ 0.18 & 88 \\
+ &  & Híbrido AG-PSO & 915.8 $\pm$ 58.5 & 827 & 16.82 $\pm$ 7.46 & 1.52 $\pm$ 0.19 & 92 \\
+\midrule
+\multirow{3}{*}{A-n45-k6} & \multirow{3}{*}{944} & AG estándar & 1097.7 $\pm$ 45.7 & 1004 & \textbf{16.28 $\pm$ 4.84} & 2.05 $\pm$ 0.10 & 173 \\
+ &  & PSO discreto & 1406.2 $\pm$ 89.4 & 1286 & 48.96 $\pm$ 9.47 & 1.99 $\pm$ 0.10 & 102 \\
+ &  & Híbrido AG-PSO & 1139.2 $\pm$ 56.8 & 1024 & 20.68 $\pm$ 6.02 & 2.16 $\pm$ 0.09 & 197 \\
+\midrule
+\multirow{3}{*}{A-n60-k9} & \multirow{3}{*}{1354} & AG estándar & 1574.5 $\pm$ 41.8 & 1495 & \textbf{16.28 $\pm$ 3.09} & 2.65 $\pm$ 0.13 & 242 \\
+ &  & PSO discreto & 2018.6 $\pm$ 94.9 & 1797 & 49.08 $\pm$ 7.01 & 2.70 $\pm$ 0.14 & 160 \\
+ &  & Híbrido AG-PSO & 1659.7 $\pm$ 65.0 & 1549 & 22.58 $\pm$ 4.80 & 2.90 $\pm$ 0.18 & 259 \\
+\midrule
+\multirow{3}{*}{B-n31-k5} & \multirow{3}{*}{672} & AG estándar & 696.0 $\pm$ 11.7 & 678 & \textbf{3.57 $\pm$ 1.75} & 1.46 $\pm$ 0.16 & 69 \\
+ &  & PSO discreto & 729.9 $\pm$ 26.4 & 693 & 8.62 $\pm$ 3.92 & 1.33 $\pm$ 0.15 & 61 \\
+ &  & Híbrido AG-PSO & 698.5 $\pm$ 13.8 & 675 & 3.94 $\pm$ 2.06 & 1.41 $\pm$ 0.15 & 64 \\
+\midrule
+\multirow{3}{*}{B-n50-k8} & \multirow{3}{*}{1312} & AG estándar & 1407.6 $\pm$ 38.1 & 1355 & \textbf{7.29 $\pm$ 2.90} & 2.24 $\pm$ 0.15 & 165 \\
+ &  & PSO discreto & 1623.2 $\pm$ 68.2 & 1500 & 23.72 $\pm$ 5.20 & 2.19 $\pm$ 0.17 & 139 \\
+ &  & Híbrido AG-PSO & 1442.8 $\pm$ 43.5 & 1361 & 9.97 $\pm$ 3.31 & 2.36 $\pm$ 0.17 & 210 \\
+\midrule
+\multirow{3}{*}{B-n78-k10} & \multirow{3}{*}{1221} & AG estándar & 1504.7 $\pm$ 53.4 & 1408 & \textbf{23.23 $\pm$ 4.37} & 3.90 $\pm$ 0.31 & 245 \\
+ &  & PSO discreto & 2166.5 $\pm$ 98.1 & 2041 & 77.43 $\pm$ 8.03 & 4.06 $\pm$ 0.33 & 177 \\
+ &  & Híbrido AG-PSO & 1639.1 $\pm$ 56.8 & 1502 & 34.24 $\pm$ 4.65 & 4.33 $\pm$ 0.28 & 270 \\
+\bottomrule
+\end{tabular}}
+\\[2pt]\parbox{0.97\linewidth}{\footnotesize\emph{Nota.} Corrida completa de 500 iteraciones. Medias y desviaciones estándar (DE) de 30 réplicas independientes por celda. $Z^{*}$: óptimo o mejor valor conocido (CVRPLIB). Negritas: menor brecha media de la instancia. $t_{95}$: iteración en que se logra el 95\,\% de la mejora total. Elaboración propia.}
+\end{table}

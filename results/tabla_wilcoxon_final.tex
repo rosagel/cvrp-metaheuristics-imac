@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Pruebas pareadas de Wilcoxon sobre el costo final (500 iteraciones).}
+\label{tab:wil_final}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc ccc ccc}
+\toprule
+ & \multicolumn{3}{c}{AG vs. PSO} & \multicolumn{3}{c}{AG-PSO vs. AG} & \multicolumn{3}{c}{AG-PSO vs. PSO}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Instancia & $\tilde{\Delta}$ & $p_{\text{Holm}}$ & $\delta$ & $\tilde{\Delta}$ & $p_{\text{Holm}}$ & $\delta$ & $\tilde{\Delta}$ & $p_{\text{Holm}}$ & $\delta$ \\
+\midrule
+A-n32-k5 & -140.0 & <0.001 & +0.95 & +59.0 & 0.015 & -0.50 & -93.0 & <0.001 & +0.78 \\
+A-n45-k6 & -302.5 & <0.001 & +1.00 & +35.0 & 0.011 & -0.45 & -260.5 & <0.001 & +1.00 \\
+A-n60-k9 & -457.0 & <0.001 & +1.00 & +62.0 & <0.001 & -0.79 & -342.0 & <0.001 & +1.00 \\
+B-n31-k5 & -35.0 & <0.001 & +0.81 & -0.0 & 0.571 & -0.12 & -25.0 & <0.001 & +0.75 \\
+B-n50-k8 & -205.0 & <0.001 & +1.00 & +40.0 & 0.014 & -0.50 & -195.5 & <0.001 & +0.98 \\
+B-n78-k10 & -665.5 & <0.001 & +1.00 & +130.0 & <0.001 & -0.91 & -534.0 & <0.001 & +1.00 \\
+\bottomrule
+\end{tabular}}
+\\[2pt]\parbox{0.97\linewidth}{\footnotesize\emph{Nota.} $\tilde{\Delta}$: mediana de las diferencias pareadas de costo (primer algoritmo menos segundo; negativo = el primero es mejor). $p_{\text{Holm}}$: valor $p$ de la prueba de rangos con signo de Wilcoxon (bilateral) con corrección de Holm sobre las 18 comparaciones; $\delta$: delta de Cliff (positivo = el primero es mejor, es decir, de menor costo). Pares por semilla (misma población inicial), $n=30$. Elaboración propia.}
+\end{table}
